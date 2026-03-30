@@ -1,0 +1,34 @@
+[
+  {
+    "instruction": "What is the primary service offered by iFreight.id?",
+    "output": "iFreight.id is a digital platform that connects shippers with various logistics vendors, including shipping lines, trucking companies, and customs clearance brokers. It allows users to browse and compare rates, book shipments, and manage documents all in one place."
+  },
+  {
+    "instruction": "Explain iFreight's 'Easy Import' service.",
+    "output": "The **Easy Import** service is designed to simplify the import process for individuals and micro-businesses. It guides users through the entire process, from purchasing items on international platforms like Alibaba and Taobao to handling customs and doorstep delivery. It guarantees a legal and secure process for personal imports."
+  },
+  {
+    "instruction": "How does iFreight ensure transparency in pricing?",
+    "output": "iFreight ensures transparency by providing **direct rates** from vendors with **no mark-up**. The platform charges a flat fee for its service, allowing users to see the genuine cost from the respective shipping lines or carriers."
+  },
+  {
+    "instruction": "What are the main services iFreight provides for businesses?",
+    "output": "For businesses, iFreight provides large-scale logistics solutions, including **Ocean Freight** (FCL/LCL), comprehensive **Trucking services** for inland logistics, and hassle-free **customs and document handling**."
+  },
+  {
+    "instruction": "What is the function of the centralized document management system on the iFreight platform?",
+    "output": "The centralized document management system on iFreight's platform allows shippers to securely manage and track all their essential shipping documents, such as Bill of Lading, customs documents, and Delivery Orders, in a single system to avoid clutter and loss."
+  },
+  {
+    "instruction": "Who are the target customers for iFreight.id?",
+    "output": "iFreight.id serves both **corporates** with large-scale shipping needs and **individuals** or micro-businesses that require a simpler process for importing personal items."
+  },
+  {
+    "instruction": "What payment options are available on the iFreight platform?",
+    "output": "iFreight offers various payment methods for user convenience, including **Virtual Accounts**, **iFreight Cash** (a deposit-based fund), and credit options like **iFreight Credit** and **Credit Card** payments through a secure gateway."
+  },
+  {
+    "instruction": "How does iFreight simplify the booking process for a shipment?",
+    "output": "The platform simplifies the booking process by allowing users to create a booking, compare rates directly from various vendors, track the shipment, and make secure payments all from one user-oriented interface."
+  }
+]
